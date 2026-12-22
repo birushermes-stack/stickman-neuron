@@ -1,0 +1,14 @@
+{
+  "meta": { "title": "THE WILD HORSE EFFECT", "fps": 30, "duration": 14 },
+  "scenes": [
+    { "start": 0, "duration": 3, "type": "snake_saw", "beat": "slide",
+      "text": ["A SNAKE", "SLID ACROSS A {{ROUGE|SAW}}"] },
+    { "start": 3, "duration": 3, "type": "snake_saw", "beat": "cut",
+      "text": ["AND THE BLADE", "NICKED HIM."] },
+    { "start": 6, "duration": 3, "type": "snake_saw", "beat": "angry",
+      "ui": { "heartbeat": true }, "text": ["BUT THE SNAKE", "TOOK IT AS AN {{ROUGE|ATTACK}}."] },
+    { "start": 9, "duration": 3, "type": "snake_saw", "beat": "dead",
+      "ui": { "heartbeat": true }, "text": ["HIS {{ROUGE|REACTION}} DID."] },
+    { "start": 12, "duration": 2, "type": "title", "title": "THE WILD HORSE EFFECT" }
+  ]
+}
